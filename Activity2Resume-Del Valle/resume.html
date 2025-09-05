@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #eef2ff, #f9f9ff);
+      color: #000000;
+    }
+    .resume {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  max-width: 1000px;
+  margin: 20px auto;
+  background: #fff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25); 
+  border-radius: 12px;
+}
+
+    .left {
+      background: #f1f7fc;
+      padding: 20px;
+    }
+    .right {
+      padding: 20px;
+      background: linear-gradient(#f4f6f9, #e9f3ff);
+    }
+    .profile-pic {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .profile-pic img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #000000;
+    }
+    h1, h2 {
+      margin: 10px 0;
+      color: #000000;
+    }
+    h1 {
+      font-size: 28px;
+    }
+    h2 {
+      font-size: 20px;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 5px;
+      margin-top: 25px;
+    }
+    p, li {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .contact-info p {
+      margin: 5px 0;
+    }
+    .skills-bar {
+      margin: 8px 0;
+    }
+    .bar {
+      height: 6px;
+      background: #ddd;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      background: #00db63;
+    }
+    .software-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .software-grid div {
+      border: 1px solid #000000;
+      padding: 15px;
+      text-align: center;
+      font-weight: bold;
+    }
+    .references li {
+      margin-bottom: 10px;
+    }
+    .skills-icons {
+      
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 80px;
+  margin-top: 15px;
+  text-align: center;
+}
+.skills-icons img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+.skills-icons p {
+  font-size: 14px;
+  margin: 0;
+}
+
+.certificates {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  text-align: center;
+}
+
+.certificates img {
+  width: 100%;
+  max-width: 200px; 
+  border: 2px solid #333;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+.certificates p {
+  margin-top: 5px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+
+
+  </style>
+</head>
+<body>
+
+<div class="resume">
+
+  <div class="left">
+    <div class="profile-pic">
+      <img src="jobert.jpg" alt="Profile Photo">
+      <h1>Jobert F. Del Valle</h1>
+      <p>Aspiring Network Administrator and Web Developer</p>
+    </div>
+
+    <h2>Objective</h2>
+    <p>To contribute my skills and gain some knowledge and advantages where I can utilize my skills and capabilities that may contribute in achieving the company’s objective</p>
+    <p>•	To obtain a job that will enable me to use my knowledge being an efficient and effective employee in which it provides enhancement of my skills and develop my personality based on the given duty.</p>
+    
+    <h2>Contact</h2>
+    <div class="contact-info">
+      <br>
+      <p>📍 Address: 45 Dorotea Road Barangay 99, Caloocan City</p>
+      <br>
+      <p>📞 Contact: 09485573055</p>
+      <br>
+      <p>✉️ Email: delvallejobert2002@gmail.com</p>
+      <br>
+    </div>
+
+    <h2>Education</h2>
+    <ul>
+      <br>
+      <li><b>Global Reciprocal Colleges</b><br>Bachelor of Science in Information Technology - 2023 - Present</li>
+      <br>
+      <li><b>Naujan Municipal High School</b><br>Senior High - 2010 - 2014</li>
+      <br>
+      <li><b>Laguna National High School</b><br>Junior High - 2005 - 2010</li>
+      <br>
+      <li><b>Manuel R. Marcos Sr. Elementary School</b><br> 2005 - 2010</li>
+      <br>
+    </ul>
+
+    <h2>Languages</h2>
+    <ul>
+      <li>English - Average</li>
+      <li>Filipino - Fluent</li>
+    </ul>
+
+    <h2>Personal Info</h2>
+    <ul>
+      <li>Birthday: February 12, 2002</li>
+      <li>Age: 23</li>
+      <li>Religion: Catholic</li>
+      <li>Height: 5'6"</li>
+      <li>Weight: 90</li>
+      <li>Nickname: Bert</li>
+      <li>Nationality: Filipino</li>
+    </ul>
+
+  </div>
+
+  <div class="right">
+  <div class="right"></div>
+<h2>Projects</h2>
+<ul>
+    <li><b>Inventory Management System</b> (PHP, HTML, CSS, MySQL) <br>
+      Developed a Web-based sales order and inventory system with kiosk.</li>
+    <li><b>E-commerce Shoes Store</b> (HTML, CSS, JS, React-Native, MySQL) <br>
+      StepStyles</li>
+    <li><b>Library Management System</b> (Python)</li>
+    <li><b>Mobile App Portfolio</b> (Flutter)</li>
+    <li><b>Window Server (Surname as Admin)</b> (Networking 2)</li>
+</ul>
+
+
+<h2>Professional Skills</h2>
+<div class="skills-icons">
+  <div>
+    <img src="Python-Emblem.png" alt="Python">
+    <p>Python</p>
+  </div>
+  <div>
+    <img src="photoshop.png" alt="Photoshop">
+    <p>Photoshop</p>
+  </div>
+  <div>
+    <img src="HTML.png" alt="HTML">
+    <p>HTML</p>
+  </div>
+  <div>
+    <img src="CSS.png" alt="CSS">
+    <p>CSS</p>
+  </div>
+  <div>
+    <img src="React.png" alt="React-native">
+    <p>React-native</p>
+  </div>
+  <div>
+    <img src="MySQL.png" alt="MySQL">
+    <p>MySQL</p>
+  </div>
+</div>
+
+
+
+<h2>References</h2>
+<li><b>Carla May F. Del Valle</b> (Senior Accounting Assistant) <br>
+      Motortrade </li><br></br>
+<li><b>Merlina Evangelista</b> (Accountant) <br>
+      7th Power Company</li><br></br>
+<li><b>John Loyd d. Sambrano</b> (Pest Control Super Visor) <br>
+      Pest Science Corporated</li>
+<br>
+<br>
+<br>
+<br>
+
+<h2>Certificates & Awards</h2>
+   <div class="certificates">
+     <div>
+             <p>Python Essentials 1 Certificate</p>
+       <img src="cisco badge.png" alt="Python Essentials Certificate">
+
+     </div>
+     <div>
+      <br>
+      <br>
+             <p>Senior High Award</p>
+       <img src="Award 1.jpg" alt="Academic Award"></br>
+        <img src="Award 3.jpg" alt="Academic Award">
